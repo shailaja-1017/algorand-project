@@ -1,0 +1,2 @@
+# algorand-project
+MY FIRST ALGORAND ASSIGNMENT PROJECT
